@@ -16,4 +16,9 @@ pythonでは想定解でもTLEになる場合があります。その場合はpy
 
 #ページ一覧
 
-- (dsu)
+- [disjoint set union](#dsu)
+- [fenwick tree](#fenwicktree)
+- [maxflow](#maxflow)
+- [mincostflow](#mincostflow)
+- [math](#math)
+- [pythonテクニック集](#python-technique)
