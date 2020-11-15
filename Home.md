@@ -12,4 +12,4 @@ ACL-for-pythonの使い方を書きます。
 pythonでは想定解でもTLEになる場合があります。その場合はpypyで提出すると通るかもしれません。
 基本的にこのライブラリを使う場合は、初手pypyで提出するのが良いのかもしれません。
 
-ライブラリごとに使用例を書きます。基本はAtCoder Library Practice Contest(https://atcoder.jp/contests/practice2)の問題を使いますが、ACL contest 1(https://atcoder.jp/contests/acl1)のネタバレを含む場合があります。
+ライブラリごとに使用例を書きます。基本は[AtCoder Library Practice Contest](https://atcoder.jp/contests/practice2) の問題を使いますが、[ACL contest 1](https://atcoder.jp/contests/acl1)のネタバレを含む場合があります。
