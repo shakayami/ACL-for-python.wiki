@@ -14,7 +14,8 @@ pythonでは想定解でもTLEになる場合があります。その場合はpy
 
 ライブラリごとに使用例を書きます。基本は[AtCoder Library Practice Contest](https://atcoder.jp/contests/practice2) の問題を使いますが、[ACL contest 1](https://atcoder.jp/contests/acl1)のネタバレを含む場合があります。
 
-#ページ一覧
+# ページ一覧
+(随時更新予定)
 
 - [disjoint set union](dsu)
 - [fenwick tree](fenwicktree)
