@@ -22,4 +22,10 @@ pythonでは想定解でもTLEになる場合があります。その場合はpy
 - [maxflow](maxflow)
 - [mincostflow](mincostflow)
 - [math](math)
+- [segtree](segtree)
+- [convolution](convolution)
+- [string](string)
+- [scc](scc)
+- [two-sat](two-sat)
+
 - [pythonテクニック集](python-technique)
