@@ -19,6 +19,10 @@ G=segtree([0 for i in range(N)],func,ide_ele)
 |max|-INF|最大値|
 |gcd|0|最大公約数|
 |lcm|1|最小公倍数|
+|xor|0|排他的論理和|
+|or|0|bitwise or|
+|and|(2^N-1)|bitwise and（Nは制約に応じて十分大きな値を取る）|
+|convolution|[1]|多項式の積（[畳み込み](convolution)を参照）|
 
 注：INFは、実装する際には適当な大きな数（ex:10の15乗）などを定める。ここで、INFの値の大きさが足りないと誤答の原因になるかもしれない。pythonだとmathにinfというものが実装されているが、バージョンが古いpythonでは使うことができない。
 
