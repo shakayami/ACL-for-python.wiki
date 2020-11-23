@@ -15,17 +15,18 @@ pythonでは想定解でもTLEになる場合があります。その場合はpy
 ライブラリごとに使用例を書きます。基本は[AtCoder Library Practice Contest](https://atcoder.jp/contests/practice2) の問題を使いますが、[ACL contest 1](https://atcoder.jp/contests/acl1)のネタバレを含む場合があります。
 
 # ページ一覧
-(随時更新予定)
 
 - [disjoint set union](dsu)
 - [fenwick tree](fenwicktree)
 - [maxflow](maxflow)
 - [mincostflow](mincostflow)
 - [math](math)
-- [segtree](segtree)
 - [convolution](convolution)
 - [string](string)
 - [scc](scc)
 - [two-sat](two-sat)
+- [segtree](segtree)
+- [lazysegtree](lazysegtree)
 
+(以下はACLとは直接の関係がないもの)
 - [pythonテクニック集](python-technique)
