@@ -146,3 +146,16 @@ for k in range(2*M+1):
         ans.append(abs(k-M))
 print(min(ans))
 ```
+
+## 順序付き集合
+pythonにはC++でいうstd::setに対応するものが無いみたいです。
+
+pythonにもsetはありますが、順序がついてないので二分探索ができません。
+
+よって、std::setを想定解とした問題ではpython勢が不利になる場合があります。
+
+ということでライブラリの紹介です。これはACL-for-Pythonの作者がつくったものでは**ありません**。
+
+https://github.com/grantjenks/python-sortedcontainers
+
+ライセンスについては、これはApache Licence 2.0で公開されているため、競技プログラミングに使う分には問題がないと思います。
