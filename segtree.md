@@ -70,6 +70,17 @@ from math import gcd
 def lcm(x,y):
     return (x*y)//gcd(x,y)
 G=segtree(LIST,lcm,1)
+
+# xor
+G=segtree(LIST,(lambda x,y:x^y),0)
+
+# or
+G=segtree(LIST,(lambda x,y:x|y),0)
+
+# and
+N=30
+G=segtree(LIST,(lambda x,y:x&y),(1<<N)-1)
+
 ```
 関数はラムダ式で定義しても、defで定義してもどちらでも問題ない。
 
@@ -123,6 +134,12 @@ G.min_left(r,f)
 ## update
 内部処理用の関数なので使うことはあまりないかも…
 
+## debug
+```python
+print(G)
+```
+2021年6月3日以降のバージョンでは、print関数を使うことでデバッグすることができます。
+printをするとGの中身がlist形式として表示されます。
 ## 使用例
 (https://atcoder.jp/contests/practice2/tasks/practice2_j)
 ```python
