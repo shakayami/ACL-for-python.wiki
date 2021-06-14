@@ -35,7 +35,7 @@ mapping(f,x)=f(x)
 ここで注意しなければいけないのは、xは区間での情報を持っていることである。
 xはa_l * ... * a_{r-1}という形になっている場合、
 mapping(f,x)はf(a_l)* ... * f(a_{r-1})という出力になっている。
-つまり、mappingで演算をうまく定義するために、余分に情報を添加する場合がある。これはRange Affine Range Sum (https://atcoder.jp/contests/practice2/tasks/practice2_k)がわかりやすい例である。
+つまり、mappingで演算をうまく定義するために、余分に情報を添加する場合がある。これはRange Affine Range Sum ( https://atcoder.jp/contests/practice2/tasks/practice2_k )がわかりやすい例である。
 
 ### composition
 これは、Fの元であるf,gを取ってきたときに、
