@@ -30,3 +30,9 @@ B=[int(i) for i in input().split()]
 CONV=FFT(998244353)
 print(*CONV.convolution(A,B))
 ```
+
+## 任意modのconvolution
+10^9+7という素数は、10^9+6が2で1回しか割り切れないため、FFTをするには向いていません。
+そのような素数に対してFFTをするためには、「FFTに適している素数」を複数回使ってFFTしたあと、中国剰余定理で復元するのがよいでしょう。実装例は以下のリンクです。
+
+https://judge.yosupo.jp/submission/46207
