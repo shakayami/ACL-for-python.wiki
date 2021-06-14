@@ -31,3 +31,4 @@ pythonでは想定解でもTLEになる場合があります。その場合はpy
 (以下はACLとは直接の関係がないもの)
 - [pythonテクニック集](python-technique)
 - [prime_fact](prime_fact)
+- [fps](fps)
