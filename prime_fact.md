@@ -19,3 +19,6 @@ $N=p_1^{r_1}\cdots p_k^{r_k}$
 
 ## verify
 https://judge.yosupo.jp/problem/factorize
+
+## verifyの実装例
+https://judge.yosupo.jp/submission/50325
