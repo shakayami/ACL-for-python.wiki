@@ -56,10 +56,12 @@ https://judge.yosupo.jp/submission/50337
 ## Stirling Number of the First Kind
 第一種スターリング数
 FFTと分割統治を使う
+
 https://judge.yosupo.jp/submission/50338
 
 ## Stirling Number of the Second Kind
 第二種スターリング数
+
 https://judge.yosupo.jp/submission/50339
 
 ## Bernoulli Number
@@ -69,12 +71,17 @@ https://judge.yosupo.jp/submission/50339
 https://judge.yosupo.jp/submission/50341
 
 ## Partition Function
+分割数
+母関数のlogはO(NlogN)で求められるため、exp of formal power seriesで復元する
+
 https://judge.yosupo.jp/submission/50342
 
 ## Polynomial Taylor Shift
 https://judge.yosupo.jp/submission/50343
 
 ## #_p subset sum
+分割数と似ている。少々ひねる必要がある。
+
 https://judge.yosupo.jp/submission/50344
 
 ## 謝辞
