@@ -1,17 +1,17 @@
 # scc
 強連結成分分解をします
 
-冒頭にある
+~~冒頭にある~~
 ```python
 import sys
 sys.setrecursionlimit(10**6)
 ```
-が無いと再帰制限に引っかかってREの原因となります。必要に応じて数字を10**6から変えてください。
+~~が無いと再帰制限に引っかかってREの原因となります。必要に応じて数字を10**6から変えてください。~~
+
+追記：2022年2月22日のアップデートにより、非再帰バージョンに変更されました。よって以降のバージョンではsetrecursionlimitは必要ありません。
 ## 使用例
 (https://atcoder.jp/contests/practice2/tasks/practice2_g)
 ```python
-import sys
-sys.setrecursionlimit(10**6)
 def scc(N,edges):
     # (中略)
 N,M=map(int,input().split())
