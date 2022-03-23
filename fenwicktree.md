@@ -17,14 +17,14 @@ FT.add(i,a)
 ```
 i番目の値をaに更新します
 ## 和を求める1
-``python
+```python
 print(FT.sum0(r))
 ```
 a_0+...+a_{r-1}の総和、つまりsum(a[:r])を求めます。
 
 ## 和を求める2
-``python
-print(FT.sum0(l,r))
+```python
+print(FT.sum(l,r))
 ```
 a_l+...+a_{r-1}の総和、つまりsum(a[l:r])を求めます。
 
