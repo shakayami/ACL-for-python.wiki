@@ -108,3 +108,11 @@ for e in G.edges():
 for i in range(N):
     print("".join(T[i]))
 ```
+
+##トラブルシューティング
+もしREになった場合、原因として再帰上限に引っかかったということが考えられる。そのような場合においては、
+```python
+import sys
+sys.setrecursionlimit(hoge)
+```
+といったコードを先頭に加えるとよい。詳しくは[ここ](./python-technique#%E5%86%8D%E5%B8%B0%E5%88%B6%E9%99%90)を参照
