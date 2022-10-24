@@ -53,7 +53,7 @@ import sys
 sys.setrecursionlimit(10**6)
 ```
 dfsなどで再帰するとき、再帰的なプログラミングだと、再帰制限回数（デフォルトでは1000回）を超えてしまいREとなってしまいます。それを防ぐために、再帰制限回数を設定で変更しているのです。
-ACL-for-pythonでは、two-satとsccを使う際にこの「おまじない」が無いとREになる可能性があります。
+ACL-for-pythonでは、two-satとscc（まれにmaxflow）を使う際にこの「おまじない」が無いとREになる可能性があります。
 setrecursionlimitに設定できる最大の数は2147483647(=2^31-1)です。
 
 
