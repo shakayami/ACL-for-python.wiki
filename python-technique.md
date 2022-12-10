@@ -161,3 +161,9 @@ pythonにもsetはありますが、順序がついてないので二分探索�
 https://github.com/grantjenks/python-sortedcontainers
 
 ライセンスについては、これはApache Licence 2.0で公開されているため、競技プログラミングに使う分には問題がないと思います。
+
+他には、tatyam氏が作成したSortedSetもあります。
+
+https://qiita.com/tatyam/items/492c70ac4c955c055602
+
+https://github.com/tatyam-prime/SortedSet
