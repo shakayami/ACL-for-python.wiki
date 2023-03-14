@@ -36,3 +36,7 @@ print(*CONV.convolution(A,B))
 そのような素数に対してFFTをするためには、「FFTに適している素数」を複数回使ってFFTしたあと、中国剰余定理で復元するのがよいでしょう。実装例は以下のリンクです。
 
 https://judge.yosupo.jp/submission/46207
+https://judge.yosupo.jp/submission/126012
+
+同様に2という素数も、2-1が2で0回しか割れないため、FFTをするには向いていません。
+mod 2でFFTしたい場合、mod 998244353でFFTした後、最終結果をmod 2にして計算するのが良いでしょう。
