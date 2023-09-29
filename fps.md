@@ -87,9 +87,10 @@ https://judge.yosupo.jp/submission/50344
 ## 謝辞
 実装するにあたって、以下のリンクを参考にしました。ありがとうございます！
 
-https://ei1333.github.io/luzhiled/snippets/math/formal-power-series.html
+ttps://opt-cp.com/fps-implementation/
+ はリンク切れしているので以下を参照
 
-~~ https://opt-cp.com/fps-implementation/ ~~
-上記リンクはリンク切れしているので以下を参照
 https://web.archive.org/web/20220813112322/https://opt-cp.com/fps-implementation/
+
+https://ei1333.github.io/luzhiled/snippets/math/formal-power-series.html
 
