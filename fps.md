@@ -89,4 +89,7 @@ https://judge.yosupo.jp/submission/50344
 
 https://ei1333.github.io/luzhiled/snippets/math/formal-power-series.html
 
-https://opt-cp.com/fps-implementation/
+~~ https://opt-cp.com/fps-implementation/ ~~
+上記リンクはリンク切れしているので以下を参照
+https://web.archive.org/web/20220813112322/https://opt-cp.com/fps-implementation/
+
